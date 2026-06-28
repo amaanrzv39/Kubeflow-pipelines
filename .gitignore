@@ -2,4 +2,4 @@
 __pycache__/
 logs/
 .env
-*.egg-info/
+src.egg-info/
