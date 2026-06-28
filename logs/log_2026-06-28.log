@@ -1,0 +1,108 @@
+2026-06-28 16:30:49,557 - INFO - Data Processing Initialized...
+2026-06-28 16:30:49,801 - INFO - Data loaded sucesfully..
+2026-06-28 16:30:50,079 - INFO - Basic Processing Done..
+2026-06-28 16:30:50,276 - INFO - Selected features are : ['Healthcare_Costs', 'Tumor_Size_mm', 'Treatment_Type', 'Diabetes', 'Mortality_Rate_per_100K', 'Insurance_Status', 'Cancer_Stage', 'Screening_History']
+2026-06-28 16:30:50,278 - INFO - Feature selection done..
+2026-06-28 16:30:50,357 - INFO - splitting and Scaling Done..
+2026-06-28 16:30:50,369 - INFO - Model training Data saved successfully...
+2026-06-28 16:30:50,369 - INFO - Data Processing Pipline execusted sucesfuly....
+2026-06-28 16:38:09,352 - INFO - Data Processing Initialized...
+2026-06-28 16:38:09,553 - INFO - Data loaded sucesfully..
+2026-06-28 16:38:09,826 - INFO - Basic Processing Done..
+2026-06-28 16:38:10,021 - INFO -                        Feature   Chi2 Score   p_value
+19            Healthcare_Costs  2097.430133  0.000000
+4                Tumor_Size_mm     7.971461  0.004752
+16              Treatment_Type     4.987144  0.025536
+11                    Diabetes     2.103967  0.146918
+21     Mortality_Rate_per_100K     1.963077  0.161185
+25            Insurance_Status     1.464241  0.226257
+3                 Cancer_Stage     1.281849  0.257555
+14           Screening_History     1.159519  0.281565
+0                      Country     0.883425  0.347265
+24           Healthcare_Access     0.713346  0.398335
+1                          Age     0.679739  0.409677
+17            Survival_5_years     0.545494  0.460165
+9                    Diet_Risk     0.445386  0.504534
+23     Economic_Classification     0.381835  0.536623
+22              Urban_or_Rural     0.355363  0.551093
+6              Smoking_History     0.280786  0.596187
+7          Alcohol_Consumption     0.209884  0.646859
+20     Incidence_Rate_per_100K     0.208835  0.647682
+8                  Obesity_BMI     0.151591  0.697019
+5               Family_History     0.095201  0.757666
+15             Early_Detection     0.063440  0.801140
+18                   Mortality     0.056049  0.812853
+13            Genetic_Mutation     0.049299  0.824288
+10           Physical_Activity     0.048910  0.824972
+2                       Gender     0.011476  0.914690
+12  Inflammatory_Bowel_Disease     0.001772  0.966423
+2026-06-28 16:38:10,021 - INFO - Selected features are : ['Healthcare_Costs', 'Tumor_Size_mm', 'Treatment_Type']
+2026-06-28 16:38:10,022 - INFO - Feature selection done..
+2026-06-28 16:38:10,091 - INFO - splitting and Scaling Done..
+2026-06-28 16:38:10,101 - INFO - Model training Data saved successfully...
+2026-06-28 16:38:10,102 - INFO - Data Processing Pipline execusted sucesfuly....
+2026-06-28 16:39:11,779 - INFO - Data Processing Initialized...
+2026-06-28 16:39:11,972 - INFO - Data loaded sucesfully..
+2026-06-28 16:39:12,237 - INFO - Basic Processing Done..
+2026-06-28 16:39:12,436 - INFO -                        Feature   Chi2 Score   p_value
+19            Healthcare_Costs  2097.430133  0.000000
+4                Tumor_Size_mm     7.971461  0.004752
+16              Treatment_Type     4.987144  0.025536
+11                    Diabetes     2.103967  0.146918
+21     Mortality_Rate_per_100K     1.963077  0.161185
+25            Insurance_Status     1.464241  0.226257
+3                 Cancer_Stage     1.281849  0.257555
+14           Screening_History     1.159519  0.281565
+0                      Country     0.883425  0.347265
+24           Healthcare_Access     0.713346  0.398335
+1                          Age     0.679739  0.409677
+17            Survival_5_years     0.545494  0.460165
+9                    Diet_Risk     0.445386  0.504534
+23     Economic_Classification     0.381835  0.536623
+22              Urban_or_Rural     0.355363  0.551093
+6              Smoking_History     0.280786  0.596187
+7          Alcohol_Consumption     0.209884  0.646859
+20     Incidence_Rate_per_100K     0.208835  0.647682
+8                  Obesity_BMI     0.151591  0.697019
+5               Family_History     0.095201  0.757666
+15             Early_Detection     0.063440  0.801140
+18                   Mortality     0.056049  0.812853
+13            Genetic_Mutation     0.049299  0.824288
+10           Physical_Activity     0.048910  0.824972
+2                       Gender     0.011476  0.914690
+12  Inflammatory_Bowel_Disease     0.001772  0.966423
+2026-06-28 16:39:12,437 - INFO - Selected features are : ['Healthcare_Costs', 'Tumor_Size_mm', 'Treatment_Type', 'Diabetes', 'Mortality_Rate_per_100K', 'Insurance_Status', 'Cancer_Stage', 'Screening_History']
+2026-06-28 16:39:12,438 - INFO - Feature selection done..
+2026-06-28 16:39:12,510 - INFO - splitting and Scaling Done..
+2026-06-28 16:39:12,518 - INFO - Model training Data saved successfully...
+2026-06-28 16:39:12,518 - INFO - Data Processing Pipline execusted sucesfuly....
+2026-06-28 16:44:17,917 - INFO - Model Training Initialization...
+2026-06-28 16:44:17,928 - INFO - Data loaded for Model
+2026-06-28 16:44:24,353 - INFO - Model trained and saved sucesfully...
+2026-06-28 16:44:24,613 - INFO - Accuracy : 0.5995820895522388 ; Precision : 0.5443794844081741 ; Recall : 0.5995820895522388 ; F1-Score : 0.4501832858908892
+2026-06-28 16:44:24,648 - INFO - ROC-AUC Score : 0.4988399962770431
+2026-06-28 16:44:24,648 - INFO - Model evaluation done...
+2026-06-28 16:46:50,899 - INFO - Model Training Initialization...
+2026-06-28 16:46:50,921 - INFO - Data loaded for Model
+2026-06-28 16:46:57,614 - INFO - Model trained and saved sucesfully...
+2026-06-28 16:46:57,855 - INFO - Accuracy : 0.5995820895522388 ; Precision : 0.5443794844081741 ; Recall : 0.5995820895522388 ; F1-Score : 0.4501832858908892
+2026-06-28 16:46:57,892 - INFO - ROC-AUC Score : 0.4988399962770431
+2026-06-28 16:46:57,892 - INFO - Model evaluation done...
+2026-06-28 16:47:52,900 - INFO - Model Training Initialization...
+2026-06-28 16:47:52,912 - INFO - Data loaded for Model
+2026-06-28 16:47:59,581 - INFO - Model trained and saved sucesfully...
+2026-06-28 16:47:59,829 - INFO - Accuracy : 0.5995820895522388 ; Precision : 0.5443794844081741 ; Recall : 0.5995820895522388 ; F1-Score : 0.4501832858908892
+2026-06-28 16:47:59,863 - INFO - ROC-AUC Score : 0.4988399962770431
+2026-06-28 16:47:59,863 - INFO - Model evaluation done...
+2026-06-28 16:51:01,995 - INFO - Model Training Initialization...
+2026-06-28 16:51:02,006 - INFO - Data loaded for Model
+2026-06-28 16:51:08,605 - INFO - Model trained and saved sucesfully...
+2026-06-28 16:51:08,835 - INFO - Accuracy : 0.5995820895522388 ; Precision : 0.5443794844081741 ; Recall : 0.5995820895522388 ; F1-Score : 0.4501832858908892
+2026-06-28 16:51:08,869 - INFO - ROC-AUC Score : 0.4988399962770431
+2026-06-28 16:51:08,869 - INFO - Model evaluation done...
+2026-06-28 16:54:02,379 - INFO - Model Training Initialization...
+2026-06-28 16:54:02,391 - INFO - Data loaded for Model
+2026-06-28 16:54:09,249 - INFO - Model trained and saved sucesfully...
+2026-06-28 16:54:09,499 - INFO - Accuracy : 0.5995820895522388 ; Precision : 0.5443794844081741 ; Recall : 0.5995820895522388 ; F1-Score : 0.4501832858908892
+2026-06-28 16:54:09,536 - INFO - ROC-AUC Score : 0.4988399962770431
+2026-06-28 16:54:09,537 - INFO - Model evaluation done...
